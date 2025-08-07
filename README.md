@@ -1,6 +1,6 @@
-# attendance
+# Attendance 
 
-A new Flutter project.
+Attendance Tracker - Simple App for Managing Attendance Records
 
 ## Getting Started
 
